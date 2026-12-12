@@ -10,7 +10,7 @@ authors = ["Markus Mayer"]
 repository = "https://github.com/sunsided/rubyrushers"
 
 [workspace.dependencies]
-game-toolkit = "0.11"
+game-toolkit = "0.14"
 
 [workspace.lints.rust]
 unsafe_code = "deny"
